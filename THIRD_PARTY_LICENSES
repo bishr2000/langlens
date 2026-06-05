@@ -1,0 +1,21 @@
+Third-Party Licenses
+====================
+
+LangLens depends on the following Dart packages. All are compatible with
+the MIT license used by this project.
+
+Package         License     Source
+-------         -------     ------
+http            BSD-3       https://pub.dev/packages/http
+uuid            MIT         https://pub.dev/packages/uuid
+path            BSD-3       https://pub.dev/packages/path
+meta            BSD-3       https://pub.dev/packages/meta
+collection      BSD-3       https://pub.dev/packages/collection
+crypto          BSD-3       https://pub.dev/packages/crypto
+
+Dev dependencies:
+test            BSD-3       https://pub.dev/packages/test
+lints           BSD-3       https://pub.dev/packages/lints
+mockito         Apache-2.0  https://pub.dev/packages/mockito
+
+For full license texts, see the respective package pages linked above.

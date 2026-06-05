@@ -1,0 +1,32 @@
+name: langlens
+description: >
+  A comprehensive LLM observability & evaluation SDK for Flutter/Dart. 
+  Trace LLM calls, run evaluators (heuristic + LLM-as-judge), manage datasets & experiments,
+  and monitor performance — supporting both local (Ollama) and cloud LLMs (OpenAI, Anthropic, Google).
+version: 1.0.0
+license: MIT
+homepage: https://github.com/bishr2000/langlens
+repository: https://github.com/bishr2000/langlens
+issue_tracker: https://github.com/bishr2000/langlens/issues
+topics:
+  - llm
+  - ai
+  - tracing
+  - evaluation
+  - observability
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.2.0
+  uuid: ^4.2.1
+  path: ^1.9.0
+  meta: ^1.11.0
+  collection: ^1.18.0
+  crypto: ^3.0.3
+
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^3.0.0
+  mockito: ^5.4.4

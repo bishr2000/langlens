@@ -1,0 +1,10 @@
+name: langlens_example
+description: Example usage of LangLens
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  langlens:
+    path: ../
